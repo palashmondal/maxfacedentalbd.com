@@ -4,6 +4,19 @@ All notable changes on the `nextjs-rebuild` branch. One entry per commit.
 
 ## [Unreleased]
 
+### Add salivary stone (mealtime jaw swelling) blog post, English + Bangla
+- New bilingual post: "Swelling Under the Jaw Every Time You Eat? It Could Be a
+  Salivary Stone" (Oral Surgery) — what a salivary stone is, telling it apart
+  from a tooth infection, mumps, a swollen lymph node or a growth, safe home
+  steps, emergency warning signs, and how stones are found and removed
+- Covers Bangladesh-specific context: biryani and achar as triggers, chun-holud
+  paste, pharmacy antibiotics, khilal, dengue and ibuprofen, the MR vaccine not
+  covering mumps, and paan/zarda/gul; cites NHS and MedlinePlus home-care advice
+  and published reviews (about 80–90% of stones form in the gland under the jaw)
+- Added to `lib/blog.ts` (English) and `lib/blog-bn.ts` (Bangla), linked via
+  `BN_BY_SLUG` in `lib/i18n/posts.ts`; both `/en/blog/` and `/bn/blog/`
+  routes build and sitemap.xml picks it up automatically
+
 ### Add home-on-leave dental treatment planning blog post for workers abroad, English + Bangla
 - New bilingual post: "Home on Leave from Abroad? How to Plan Your Dental
   Treatment Before You Fly Back" (Patient Guide) — why dental problems grow

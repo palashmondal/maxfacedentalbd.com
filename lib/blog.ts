@@ -3364,10 +3364,90 @@ export const posts: BlogPost[] = [
     takeaway:
       "Book your dentist for the first week of your leave, not the last — message Maxface Dental Care in Malibagh before you fly home, and we'll plan your treatment so it's finished before you fly back.",
   },
+  {
+    slug: "salivary-gland-stone-swelling-under-jaw-eating-bangladesh",
+    title: "Swelling Under the Jaw Every Time You Eat? It Could Be a Salivary Stone",
+    excerpt:
+      "A lump under the jaw that swells up at lunch and shrinks again an hour later is often blamed on tonsils or a bad tooth. It may be a small stone blocking your saliva. Here's how to tell, what is safe to try at home, and when not to wait.",
+    category: "Oral Surgery",
+    date: "2026-12-03",
+    readTime: "6 min read",
+    image: "/images/blog/xray.jpg",
+    imageAlt: "Panoramic dental X-ray showing the upper jaw and teeth",
+    intro: [
+      "You sit down to a plate of biryani with a little achar on the side. After a few bites, one side of your jaw feels tight, then sore, and a lump rises under the jawbone. An hour or two later it is gone, until the next meal. Many people in Bangladesh live with this for months, taking it for tonsils, a \"gland problem\" or a bad tooth, and treating it with leftover antibiotics or a warm paste of chun and holud (lime and turmeric).",
+      "Swelling that comes with food and goes away afterwards is a classic sign of a salivary stone: a small, hard deposit that blocks the tube carrying saliva into your mouth. It is usually not dangerous and it can be treated. But a blocked gland can get infected, and not every lump under the jaw is a stone, so it is worth knowing the difference.",
+    ],
+    sections: [
+      {
+        heading: "What is a salivary stone?",
+        paragraphs: [
+          "Saliva (spit) is made in glands in front of your ears, under your jaw and under your tongue. It reaches the mouth through thin tubes called ducts. Sometimes minerals in the saliva, mostly calcium, harden into a stone inside a gland or duct. Doctors call this sialolithiasis. It has nothing to do with kidney stones or gallstones, and it is not the same as the \"pathor\" (tartar) your dentist removes from your teeth by scaling.",
+          "When you eat, or even smell something tok (sour), the glands start pouring out saliva. If a stone is in the way, the saliva backs up and the gland swells like a blocked drain. Published medical reviews put about 80–90% of these stones in the gland under the jaw, because its duct is long and runs uphill, and its saliva is thicker.",
+          "The exact cause is not clear. Drinking too little water and medicines that reduce saliva, such as some water tablets for blood pressure, are thought to play a part. So drink regularly, both in the summer heat and in winter, when many of us forget to.",
+        ],
+      },
+      {
+        heading: "Stone, tooth infection, mumps or something else?",
+        paragraphs: [
+          "Only an examination can tell you for sure, but the pattern gives useful clues:",
+        ],
+        list: [
+          "Salivary stone: usually one side; swells and hurts at mealtimes, especially with sour food, then settles over an hour or two. You may feel a hard spot under the tongue",
+          "Tooth or gum infection: the pain and swelling stay all day and do not follow meals. There is often a decayed, broken or tender tooth on that side",
+          "Mumps: fever and puffy cheeks in front of the ears, often on both sides, mostly in children and young people. It spreads easily. The free MR vaccine given to children in Bangladesh covers measles and rubella, not mumps, so a vaccinated child can still catch it",
+          "Swollen lymph node: a tender lump that appears with a sore throat, cold or mouth infection and shrinks as you recover",
+          "Growth or tumour: a lump that stays the same size or slowly grows, often without pain, and has no link with eating. Most are not cancer, but every one needs checking",
+        ],
+      },
+      {
+        heading: "What is safe to try at home",
+        paragraphs: [
+          "Small stones sometimes slip out on their own. If the swelling is mild, comes and goes, and you have no fever, the UK's National Health Service (NHS) and the US health library MedlinePlus suggest simple steps that help saliva flow and push the stone along:",
+        ],
+        list: [
+          "Drink plenty of water through the day. If your doctor has limited your fluids because of kidney or heart disease, keep to that limit",
+          "Suck a sugar-free sour sweet or chew sugar-free gum. Ordinary lozenges and tetul candy all day long will give you cavities instead",
+          "Gently massage the gland with clean fingers, from under the jaw forwards towards the chin. A warm cloth first can help",
+          "For pain, paracetamol suits most people. Avoid ibuprofen and similar tablets if you might have dengue, or if you have a stomach ulcer, have kidney disease or take blood thinners",
+        ],
+      },
+      {
+        heading: "What to avoid, and when not to wait",
+        paragraphs: [
+          "Never poke under the tongue with a khilal (toothpick), needle or safety pin to dig out a stone. The area is full of blood vessels and nerves, and a small wound can become a serious infection. Don't put chun on the skin, as it can burn. And don't keep buying antibiotics from the pharmacy: they may calm an infection for a while, but they cannot remove a stone.",
+          "Go to a hospital emergency department straight away if you have trouble breathing or swallowing, if the floor of your mouth is swollen and pushing your tongue up, or if the swelling is spreading down your neck. Otherwise, get seen quickly, the same day if you can, for any of the first three signs below, and book a visit soon for the last two:",
+        ],
+        list: [
+          "Fever or shivering along with the swelling",
+          "Red, hot skin over the gland, or pus or a foul, salty taste under the tongue",
+          "Swelling that no longer goes down between meals, or a mouth that will not open fully",
+          "Mealtime swelling that keeps coming back, even if it is mild",
+          "Any lump in the jaw, cheek or neck that lasts more than two to three weeks, especially if you use paan, zarda or gul or smoke. Numbness or drooping of the face needs checking sooner",
+        ],
+      },
+      {
+        heading: "How it is found and treated",
+        paragraphs: [
+          "The dentist or oral surgeon feels along the floor of your mouth and the gland, and checks your teeth to rule out an infection. An X-ray shows many stones but not all of them, so you may also need an ultrasound, which is painless and available at most diagnostic centres in Dhaka and the district towns. A CT scan is kept for cases that are still unclear. Bring any old reports and a list of your medicines. It also helps to take a phone photo of the swelling while you are eating, because it may be gone by the time you are seen.",
+          "Treatment depends on where the stone is and how big it is:",
+        ],
+        list: [
+          "Small stone near the opening of the duct: it may come out with massage or gentle widening of the opening",
+          "Stone you can feel under the tongue: often removed through a small cut inside the mouth, with the area numbed, so there is no scar on the face",
+          "Stone deeper in the duct or gland: some hospitals can remove it with a very thin camera (sialendoscopy), so ask whether this is an option for you",
+          "Gland that is badly damaged or keeps getting infected: it may need to be removed in hospital. Your other glands still make saliva",
+        ],
+      },
+    ],
+    takeaway:
+      "If one side of your jaw swells when you eat and settles afterwards, don't keep treating it with antibiotics or chun: take a photo of the swelling and book an examination at Maxface Dental Care in Malibagh to find out whether a salivary stone is the cause.",
+  },
 ];
 
 /** Display tags per post, shown on the article page next to the share row. */
 const postTags: Record<string, string[]> = {
+  "salivary-gland-stone-swelling-under-jaw-eating-bangladesh": ["Salivary Stones", "Jaw Swelling", "Oral Surgery"],
   "probashi-home-leave-dental-treatment-plan-bangladesh": ["Working Abroad", "Treatment Planning", "Patient Guide"],
   "winter-cracked-lips-mouth-corners-cold-sores-bangladesh": ["Winter Care", "Cold Sores", "Lip Health"],
   "dengue-bleeding-gums-mouth-care-bangladesh": ["Dengue", "Bleeding Gums", "Patient Safety"],
