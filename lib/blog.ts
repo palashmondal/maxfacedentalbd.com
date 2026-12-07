@@ -3443,10 +3443,80 @@ export const posts: BlogPost[] = [
     takeaway:
       "If one side of your jaw swells when you eat and settles afterwards, don't keep treating it with antibiotics or chun: take a photo of the swelling and book an examination at Maxface Dental Care in Malibagh to find out whether a salivary stone is the cause.",
   },
+  {
+    slug: "asthma-inhaler-mouth-care-thrush-teeth-bangladesh",
+    title: "Using an Asthma Inhaler? The Simple Habit That Protects Your Mouth and Teeth",
+    excerpt:
+      "Winter smog in Dhaka means more coughing, more wheezing and more puffs from the inhaler. Your inhaler is not the enemy, but it can leave white patches, a hoarse voice or a dry mouth. One 30-second habit prevents most of it.",
+    category: "Oral Health",
+    date: "2026-12-07",
+    readTime: "6 min read",
+    image: "/images/blog/hygiene.jpg",
+    imageAlt: "Toothbrushes in a glass jar on a clean bathroom counter",
+    intro: [
+      "Every winter, as the haze settles over Dhaka and the brick kilns start up, chambers and pharmacies see the same thing: more coughing, more wheezing, and more people reaching for an inhaler or a nebuliser. Air-quality trackers such as IQAir regularly place Dhaka among the most polluted cities in the world during these months, and people with asthma or COPD (a long-term lung disease, common in smokers) feel it first.",
+      "Many families in Bangladesh still think of the inhaler as a last resort, or worry that it is \"addictive\". It is not, and it is far safer than taking tablets or syrups for every flare-up. But the medicine that settles in your mouth and throat can cause a few avoidable problems. Here is what they look like, and the simple routine that prevents most of them.",
+    ],
+    sections: [
+      {
+        heading: "How an inhaler can affect your mouth",
+        paragraphs: [
+          "The WHO estimates that asthma affected about 262 million people worldwide in 2019. Most of them use a \"preventer\" inhaler, which contains a steroid that calms the swelling inside the airways. Ideally the medicine goes deep into the lungs, but some of it always lands on the tongue, cheeks and throat. The UK's National Health Service (NHS) lists these as the common mouth-related side effects of steroid inhalers:",
+        ],
+        list: [
+          "Oral thrush: a fungal infection that shows up as creamy white patches on the tongue, inner cheeks or roof of the mouth. Wiping them can leave a red, sore area",
+          "A hoarse or croaky voice",
+          "A sore throat or a burning feeling in the mouth",
+        ],
+      },
+      {
+        heading: "Dry mouth and your teeth",
+        paragraphs: [
+          "Saliva (spit) is your teeth's natural protection: it washes away food and neutralises the acid that causes cavities. Some studies suggest that reliever inhalers, the blue \"puffer\" used during an attack, can reduce saliva for a while. Breathing through the mouth with a blocked nose, which is common in winter, dries the mouth further. Several studies have also linked asthma, especially in children, with more tooth decay and gum problems, though experts still debate how much is due to the medicine itself and how much to dry mouth and diet.",
+          "Some everyday habits in Bangladesh make this worse:",
+        ],
+        list: [
+          "Sweet cough syrups and honey-lemon mixtures given at night, after the teeth have been brushed",
+          "Glass after glass of sweet cha to soothe the throat, sipped through the day",
+          "Sugary lozenges sucked for a sore throat",
+          "Skipping the night brushing because the child is coughing or already asleep",
+        ],
+      },
+      {
+        heading: "The 30-second routine after every preventer dose",
+        paragraphs: [
+          "International asthma guidelines (the Global Initiative for Asthma, GINA) and the NHS give the same simple advice. Do it every time, morning and night:",
+        ],
+        list: [
+          "Rinse your mouth with plain water, gargle, and spit it out. Do not swallow it",
+          "Use a spacer (a plastic tube that fits on the inhaler) if your doctor has given you a puffer-type inhaler. More medicine reaches the lungs and less sticks to the mouth. Spacers are sold at most medicine shops, and a doctor or nurse can show you how to use one",
+          "Take your preventer just before brushing your teeth, then brush with a fluoride toothpaste. That way the rinse and the brushing happen together",
+          "For young children who cannot rinse and spit, give a few sips of water afterwards, or wipe the mouth and face with a clean damp cloth, especially after a steroid nebuliser with a mask",
+          "Have your inhaler technique checked at each doctor's visit. Good technique means less medicine left in the mouth",
+        ],
+      },
+      {
+        heading: "Never stop your inhaler because of mouth problems",
+        paragraphs: [
+          "If you notice white patches or a sore mouth, don't stop or cut down your preventer on your own, and don't buy antifungal tablets from the pharmacy without advice. Stopping the preventer can bring on a serious asthma attack. Thrush is usually easy to treat, and your doctor may adjust the dose, the device or add a spacer. Don't scrape the patches off hard with a tongue cleaner either, as this leaves raw, painful spots.",
+          "Tell your dentist that you have asthma before any treatment, and bring your reliever inhaler to every appointment. This matters for a few reasons:",
+        ],
+        list: [
+          "Some people with asthma react badly to painkillers such as ibuprofen or aspirin. Your dentist will usually suggest paracetamol instead",
+          "Dental anxiety and strong smells can trigger wheezing in some patients, so having your inhaler within reach keeps everyone safe",
+          "If you use a steroid inhaler, your dentist can look for early thrush and dry-mouth cavities at each check-up",
+          "Fluoride varnish (a protective coating painted on the teeth) can help children and adults with a dry mouth",
+        ],
+      },
+    ],
+    takeaway:
+      "Keep using your inhaler, but rinse, gargle and spit with water after every preventer dose, and bring that inhaler along when you book a check-up at Maxface Dental Care in Malibagh so we can catch thrush and dry-mouth decay early.",
+  },
 ];
 
 /** Display tags per post, shown on the article page next to the share row. */
 const postTags: Record<string, string[]> = {
+  "asthma-inhaler-mouth-care-thrush-teeth-bangladesh": ["Asthma", "Oral Thrush", "Dry Mouth"],
   "salivary-gland-stone-swelling-under-jaw-eating-bangladesh": ["Salivary Stones", "Jaw Swelling", "Oral Surgery"],
   "probashi-home-leave-dental-treatment-plan-bangladesh": ["Working Abroad", "Treatment Planning", "Patient Guide"],
   "winter-cracked-lips-mouth-corners-cold-sores-bangladesh": ["Winter Care", "Cold Sores", "Lip Health"],

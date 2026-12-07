@@ -4,6 +4,20 @@ All notable changes on the `nextjs-rebuild` branch. One entry per commit.
 
 ## [Unreleased]
 
+### Add asthma inhaler mouth care blog post, English + Bangla
+- New bilingual post: "Using an Asthma Inhaler? The Simple Habit That Protects
+  Your Mouth and Teeth" (Oral Health) — oral thrush, hoarse voice and dry mouth
+  from inhalers, the rinse-gargle-spit routine and spacers, care for young
+  children on nebulisers, never stopping a preventer, and what to tell the
+  dentist (ibuprofen/aspirin sensitivity, bringing the reliever)
+- Covers Bangladesh-specific context: Dhaka's winter smog and brick kilns, the
+  "inhaler is addictive / last resort" belief, sweet cough syrups at night,
+  sweet cha and lozenges; cites the WHO asthma fact sheet (about 262 million
+  people in 2019), NHS steroid-inhaler advice and GINA guidance
+- Added to `lib/blog.ts` (English) and `lib/blog-bn.ts` (Bangla), linked via
+  `BN_BY_SLUG` in `lib/i18n/posts.ts`; both `/en/blog/` and `/bn/blog/`
+  routes build and sitemap.xml picks it up automatically
+
 ### Add salivary stone (mealtime jaw swelling) blog post, English + Bangla
 - New bilingual post: "Swelling Under the Jaw Every Time You Eat? It Could Be a
   Salivary Stone" (Oral Surgery) — what a salivary stone is, telling it apart
