@@ -3512,10 +3512,82 @@ export const posts: BlogPost[] = [
     takeaway:
       "Keep using your inhaler, but rinse, gargle and spit with water after every preventer dose, and bring that inhaler along when you book a check-up at Maxface Dental Care in Malibagh so we can catch thrush and dry-mouth decay early.",
   },
+  {
+    slug: "gum-boil-pimple-on-gum-dead-tooth-abscess-bangladesh",
+    title: "A \"Pimple\" on Your Gum That Keeps Coming Back? What a Gum Boil Is Really Telling You",
+    excerpt:
+      "A small painless bump on the gum that bursts, leaks a salty taste, then returns a few weeks later is not a pimple — it is usually a drain from an infected tooth. Here is why popping it or taking antibiotics never makes it go away for good.",
+    category: "Endodontics",
+    date: "2026-12-10",
+    readTime: "6 min read",
+    image: "/images/blog/root-canal.jpg",
+    imageAlt: "Modern dental treatment room with dental chair and equipment",
+    intro: [
+      "Many patients in our Malibagh chamber mention it almost in passing: \"there is a small pimple on my gum, it bursts by itself, then comes back.\" Because it usually does not hurt, people live with it for months — pressing it with a finger, pricking it with a needle, rubbing on salt or clove oil, or taking a strip of antibiotics from the pharmacy when it swells.",
+      "In Bangladesh, where many people visit a dentist only when the pain becomes unbearable, a painless gum boil is easy to ignore. But that bump is often the only visible sign of an infection sitting quietly at the root of a tooth and slowly eating into the jawbone. Understanding what it is can save the tooth — and spare you a much bigger swelling later.",
+    ],
+    sections: [
+      {
+        heading: "What a gum boil actually is",
+        paragraphs: [
+          "Dentists call it a sinus tract or parulis (a small drainage opening on the gum). It usually starts with a tooth whose pulp — the soft nerve and blood vessels inside — has died, from deep decay, an old cracked or broken tooth, a large leaking filling, or a knock years ago. Bacteria inside the dead tooth leak out of the root tip and form an abscess (a pocket of pus) in the bone.",
+          "The pus needs somewhere to go, so it tunnels through the bone and opens on the gum as a little yellow or red bump. While it keeps draining, pressure does not build up — which is exactly why it often does not hurt. Painless does not mean harmless: the infection is still there, and the bone around the root keeps being lost.",
+          "This is not rare. A 2021 systematic review and meta-analysis in the International Endodontic Journal, pooling studies from around the world, estimated that about half of adults have at least one tooth with apical periodontitis (infection or inflammation at the root tip), most of them without knowing it.",
+        ],
+      },
+      {
+        heading: "Signs it is a tooth infection, not a simple pimple",
+        list: [
+          "The bump sits on the gum near one particular tooth, usually towards the cheek or lip side",
+          "It bursts and leaks a salty, bitter or foul taste, then flattens — and returns days or weeks later in the same spot",
+          "The nearby tooth looks darker or greyish than its neighbours, has a large filling, a deep cavity, or a crack",
+          "That tooth once hurt badly — and then the pain \"went away on its own\" (often the moment the nerve died)",
+          "Biting on the tooth feels slightly tender, or it feels \"higher\" than the others",
+          "In children: a milk tooth that turned dark after a fall, with a bump on the gum above it",
+        ],
+      },
+      {
+        heading: "Why popping it and pharmacy antibiotics don't fix it",
+        paragraphs: [
+          "Squeezing or pricking the boil lets out some pus, and the bump shrinks — but the source, the infected inside of the tooth, has not been touched. A needle from the sewing box can also push new bacteria in. Salt, clove, garlic or turmeric paste may soothe the gum for a while; none of them can reach inside a dead tooth.",
+          "Antibiotics are the same story. The inside of a dead tooth has no blood supply, so the medicine cannot get there. The swelling settles for as long as you take the tablets, and the boil returns when you stop. Repeated half-courses from the pharmacy also help breed resistant bacteria — the American Dental Association's 2019 guideline advises that antibiotics are not needed at all for most localised tooth abscesses once the tooth itself is treated.",
+          "Here is the real danger of waiting: a tooth that could have been saved with a root canal treatment today can lose so much bone or tooth structure over months that the only option left is extraction.",
+        ],
+      },
+      {
+        heading: "How we treat it at the chamber",
+        paragraphs: [
+          "First we find the culprit tooth. A digital X-ray, sometimes taken with a thin, flexible tracer gently placed into the gum opening, shows exactly which root the tract leads to — this matters, because the boil does not always sit right above the guilty tooth. We also test the tooth's response to cold and check the gum pockets, to rule out a gum (periodontal) abscess, which is treated differently.",
+        ],
+        list: [
+          "Root canal treatment — cleaning out the infected inside of the tooth and sealing it. Once the source is removed, the gum boil usually closes by itself within a few weeks; no cutting of the gum is needed",
+          "A crown afterwards for back teeth, so the root-filled tooth does not crack under hard chewing",
+          "Extraction, only if the tooth is too broken or the bone loss too advanced to save — followed by a plan to replace the gap",
+          "For a child's milk tooth: a pulp treatment or removal, depending on how close the permanent tooth underneath is",
+        ],
+      },
+      {
+        heading: "When it can't wait",
+        paragraphs: [
+          "Most gum boils are a slow problem, but book promptly anyway — and go the same day, to a dental chamber or a hospital emergency department, if you notice:",
+        ],
+        list: [
+          "Swelling spreading to the cheek, under the jaw, or around the eye",
+          "Fever, feeling unwell, or swollen glands in the neck",
+          "Difficulty opening the mouth, swallowing or breathing",
+          "A gum boil if you have diabetes, are pregnant, on chemotherapy or steroids, or have a heart valve problem — infections spread faster and need earlier care",
+          "Any sore, lump or patch in the mouth that does not heal within two weeks, especially if you use paan, zarda or gul — it may not be a gum boil at all and needs checking",
+        ],
+      },
+    ],
+    takeaway:
+      "A gum \"pimple\" that keeps coming back is a draining tooth infection that popping or antibiotics cannot cure, so stop squeezing it and book a check-up with an X-ray at Maxface Dental Care in Malibagh while the tooth can still be saved.",
+  },
 ];
 
 /** Display tags per post, shown on the article page next to the share row. */
 const postTags: Record<string, string[]> = {
+  "gum-boil-pimple-on-gum-dead-tooth-abscess-bangladesh": ["Gum Boil", "Tooth Abscess", "Root Canal"],
   "asthma-inhaler-mouth-care-thrush-teeth-bangladesh": ["Asthma", "Oral Thrush", "Dry Mouth"],
   "salivary-gland-stone-swelling-under-jaw-eating-bangladesh": ["Salivary Stones", "Jaw Swelling", "Oral Surgery"],
   "probashi-home-leave-dental-treatment-plan-bangladesh": ["Working Abroad", "Treatment Planning", "Patient Guide"],

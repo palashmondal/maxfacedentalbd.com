@@ -4,6 +4,21 @@ All notable changes on the `nextjs-rebuild` branch. One entry per commit.
 
 ## [Unreleased]
 
+### Add gum boil (recurring "pimple" on the gum) blog post, English + Bangla
+- New bilingual post: "A "Pimple" on Your Gum That Keeps Coming Back? What a
+  Gum Boil Is Really Telling You" (Endodontics) — what a sinus tract/parulis
+  is, signs it comes from a dead or infected tooth, why popping it and
+  antibiotics don't cure it, how the culprit tooth is found and treated (root
+  canal, crown, extraction, milk-tooth pulp care), and same-day warning signs
+- Covers Bangladesh-specific context: pain-only dental visits, needle pricking
+  and salt/clove/garlic/turmeric remedies, pharmacy antibiotic half-courses,
+  dark milk teeth after falls, and non-healing sores in paan/zarda/gul users;
+  cites the 2021 International Endodontic Journal meta-analysis on apical
+  periodontitis prevalence and the ADA 2019 dental pain/swelling guideline
+- Added to `lib/blog.ts` (English) and `lib/blog-bn.ts` (Bangla), linked via
+  `BN_BY_SLUG` in `lib/i18n/posts.ts`; both `/en/blog/` and `/bn/blog/`
+  routes build and sitemap.xml picks it up automatically
+
 ### Add asthma inhaler mouth care blog post, English + Bangla
 - New bilingual post: "Using an Asthma Inhaler? The Simple Habit That Protects
   Your Mouth and Teeth" (Oral Health) — oral thrush, hoarse voice and dry mouth
