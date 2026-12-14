@@ -3583,10 +3583,85 @@ export const posts: BlogPost[] = [
     takeaway:
       "A gum \"pimple\" that keeps coming back is a draining tooth infection that popping or antibiotics cannot cure, so stop squeezing it and book a check-up with an X-ray at Maxface Dental Care in Malibagh while the tooth can still be saved.",
   },
+  {
+    slug: "mouthwash-chlorhexidine-daily-use-guide-bangladesh",
+    title: "Mouthwash: Do You Really Need It? Which Type, When to Use It, and the Chlorhexidine Mistake",
+    excerpt:
+      "A bottle of mouthwash from the pharmacy feels like extra protection — but used the wrong way it washes away your toothpaste's fluoride, stains your teeth brown, or hides a gum problem that needs treatment. Here is how to choose and use it properly.",
+    category: "Preventive Care",
+    date: "2026-12-14",
+    readTime: "6 min read",
+    image: "/images/blog/hygiene.jpg",
+    imageAlt: "Toothbrushes in a glass jar on a clean bathroom counter",
+    intro: [
+      "In many Dhaka homes there is now a bottle of mouthwash next to the toothpaste. Some people rinse before office to cover the smell of cigarettes, paan or zarda; some keep using the medicated rinse they were given after a scaling or an extraction months ago; others buy whatever the pharmacy counter suggests for bleeding gums or bad breath — no prescription needed.",
+      "Mouthwash can genuinely help in the right situation. But in our Malibagh chamber we regularly see the opposite: brown-stained teeth from months of daily chlorhexidine, children swallowing adult rinses, and gum disease that went untreated because the mouthwash kept the breath smelling fresh. Knowing what each type does — and what none of them can do — saves money and teeth.",
+    ],
+    sections: [
+      {
+        heading: "What mouthwash can — and can't — do",
+        paragraphs: [
+          "The food and bacteria that cause cavities and gum disease live in plaque (the soft, sticky film that builds up on teeth every day). Plaque sticks firmly to the tooth surface and hides between teeth and along the gumline. Swishing a liquid around cannot scrub it off — only a toothbrush, floss or an interdental brush can. That is why dental bodies such as the American Dental Association describe mouthwash as an optional extra to brushing and cleaning between teeth, never a replacement.",
+          "What a good mouthwash can add: a little extra fluoride for people who get many cavities, short-term germ control after gum treatment or surgery, and fresher breath for a few hours. What it cannot do: remove tartar (hardened plaque, which needs a scaling), cure gum disease, fix a decayed tooth, or treat the real cause of long-term bad breath.",
+        ],
+      },
+      {
+        heading: "The main types on the pharmacy shelf",
+        list: [
+          "Cosmetic or \"fresh breath\" rinses — mainly flavour; they mask odour for a short time and do little for teeth or gums",
+          "Fluoride mouthwash — adds fluoride to help harden enamel; useful for people with frequent cavities, braces, or a dry mouth, as advised by a dentist",
+          "Chlorhexidine mouthwash — a strong medicated antiseptic (germ-killer), usually prescribed for a short course after gum treatment, surgery or extraction, or when brushing is temporarily difficult",
+          "Alcohol-free versions — sting less and do not dry the mouth; a better choice if you have dry mouth, mouth ulcers or sensitive gums, and many families prefer them for personal or religious reasons",
+          "\"Herbal\" or \"natural\" rinses — vary widely; check whether they contain fluoride, and don't assume natural means it can replace brushing",
+        ],
+      },
+      {
+        heading: "The chlorhexidine mistake we see often",
+        paragraphs: [
+          "Chlorhexidine works well for what it is meant for. A 2017 Cochrane review (an independent summary of the best available research) found that, used alongside normal brushing, chlorhexidine mouthrinse reduces plaque and mild gum inflammation — but it also found that it commonly causes brown staining on the teeth.",
+          "The problem in Bangladesh is how long people use it. A patient is told to rinse for one week after an extraction, likes the clean feeling, and simply keeps buying the same bottle from the pharmacy for months. Long-term daily use brings side effects without extra benefit:",
+        ],
+        list: [
+          "Brown or yellowish staining on teeth, fillings and the tongue — made worse by cha, coffee and paan",
+          "A changed or dull sense of taste, especially for salty foods",
+          "Faster build-up of tartar, meaning more frequent scaling",
+          "A false sense of safety — bleeding gums may quieten down while the gum disease underneath continues",
+        ],
+      },
+      {
+        heading: "How to use mouthwash the right way",
+        list: [
+          "Don't rinse with mouthwash straight after brushing — the NHS advises using it at a different time of day (for example after lunch), so it does not wash away the fluoride left on your teeth by toothpaste",
+          "If you are prescribed chlorhexidine, wait about 30 minutes after brushing before using it, because some toothpaste ingredients weaken its effect",
+          "Use the amount and timing on the label or prescription, swish for the stated time, spit it out — don't swallow, and don't rinse with water afterwards unless told to",
+          "Use chlorhexidine only for the number of days your dentist advises, not as a daily habit",
+          "Keep mouthwash away from young children: the American Dental Association advises that children under 6 should not use it unless a dentist recommends it, because they tend to swallow it",
+          "After an extraction, a gentle rinse with warm salt water (about half a teaspoon of salt in a glass of warm water) from the next day is often all you need — follow your dentist's instructions",
+          "During Ramadan, many patients prefer to rinse after iftar rather than during the fast, to avoid swallowing any",
+        ],
+      },
+      {
+        heading: "When the bottle is hiding a problem",
+        paragraphs: [
+          "If you find you need mouthwash every day just to feel confident talking to people, the mouthwash is covering a symptom. In the summer heat and humidity, simple dehydration also makes breath worse — a glass of water helps more than another rinse. Book a dental check-up if you notice:",
+        ],
+        list: [
+          "Bad breath that comes back within an hour or two of rinsing",
+          "Gums that bleed when you brush, even if mouthwash seems to calm them",
+          "A mouth ulcer, white or red patch, or rough area that has not healed in two weeks — especially if you use paan, zarda, gul or cigarettes",
+          "A constantly dry, burning mouth, or a burning feeling every time you use mouthwash",
+          "Brown stains that brushing won't remove after a long course of chlorhexidine — a professional scaling and polishing can usually remove them",
+        ],
+      },
+    ],
+    takeaway:
+      "Mouthwash is an add-on, never a replacement for brushing — use chlorhexidine only for the days your dentist prescribes, and if you need a rinse every day to hide bad breath or bleeding gums, book a check-up at Maxface Dental Care in Malibagh so we can treat the cause, not just the smell.",
+  },
 ];
 
 /** Display tags per post, shown on the article page next to the share row. */
 const postTags: Record<string, string[]> = {
+  "mouthwash-chlorhexidine-daily-use-guide-bangladesh": ["Mouthwash", "Chlorhexidine", "Oral Hygiene"],
   "gum-boil-pimple-on-gum-dead-tooth-abscess-bangladesh": ["Gum Boil", "Tooth Abscess", "Root Canal"],
   "asthma-inhaler-mouth-care-thrush-teeth-bangladesh": ["Asthma", "Oral Thrush", "Dry Mouth"],
   "salivary-gland-stone-swelling-under-jaw-eating-bangladesh": ["Salivary Stones", "Jaw Swelling", "Oral Surgery"],

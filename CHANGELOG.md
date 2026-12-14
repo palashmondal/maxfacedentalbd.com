@@ -4,6 +4,22 @@ All notable changes on the `nextjs-rebuild` branch. One entry per commit.
 
 ## [Unreleased]
 
+### Add mouthwash and chlorhexidine guide blog post, English + Bangla
+- New bilingual post: "Mouthwash: Do You Really Need It? Which Type, When to
+  Use It, and the Chlorhexidine Mistake" (Preventive Care) — what mouthwash can
+  and can't do, cosmetic vs fluoride vs chlorhexidine vs alcohol-free rinses,
+  chlorhexidine side effects from long-term daily use, correct timing and
+  technique, children under 6, and signs a rinse is masking a real problem
+- Covers Bangladesh-specific context: over-the-counter pharmacy rinses,
+  masking cigarette/paan/zarda smell before office, post-extraction
+  chlorhexidine kept going for months, staining worsened by cha and paan,
+  Ramadan rinsing after iftar, and summer dehydration; cites the 2017 Cochrane
+  chlorhexidine mouthrinse review, NHS advice on not rinsing straight after
+  brushing, and ADA advice on mouthwash for children under 6
+- Added to `lib/blog.ts` (English) and `lib/blog-bn.ts` (Bangla), linked via
+  `BN_BY_SLUG` in `lib/i18n/posts.ts`; both `/en/blog/` and `/bn/blog/`
+  routes build and sitemap.xml picks it up automatically
+
 ### Add gum boil (recurring "pimple" on the gum) blog post, English + Bangla
 - New bilingual post: "A "Pimple" on Your Gum That Keeps Coming Back? What a
   Gum Boil Is Really Telling You" (Endodontics) — what a sinus tract/parulis
