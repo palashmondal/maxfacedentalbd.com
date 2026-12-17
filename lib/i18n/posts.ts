@@ -71,6 +71,7 @@ const BN_BY_SLUG: Record<string, string> = {
   "asthma-inhaler-mouth-care-thrush-teeth-bangladesh": "asthma-inhaler-mouth-care-thrush-teeth-bangladesh-bn",
   "gum-boil-pimple-on-gum-dead-tooth-abscess-bangladesh": "gum-boil-pimple-on-gum-dead-tooth-abscess-bangladesh-bn",
   "mouthwash-chlorhexidine-daily-use-guide-bangladesh": "mouthwash-chlorhexidine-daily-use-guide-bangladesh-bn",
+  "child-braces-check-age-7-early-orthodontic-bangladesh": "child-braces-check-age-7-early-orthodontic-bangladesh-bn",
 };
 
 // Category label per locale (keeps the /bn filter chips in Bangla while the

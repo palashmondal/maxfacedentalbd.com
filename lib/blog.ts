@@ -3657,10 +3657,80 @@ export const posts: BlogPost[] = [
     takeaway:
       "Mouthwash is an add-on, never a replacement for brushing — use chlorhexidine only for the days your dentist prescribes, and if you need a rinse every day to hide bad breath or bleeding gums, book a check-up at Maxface Dental Care in Malibagh so we can treat the cause, not just the smell.",
   },
+  {
+    slug: "child-braces-check-age-7-early-orthodontic-bangladesh",
+    title: "Does Your Child Need Braces? Why the First Orthodontic Check Should Happen Around Age 7",
+    excerpt:
+      "Most parents in Bangladesh wait until after SSC to think about crooked teeth — by then, some problems that were easy to guide at age 7 need longer, costlier treatment. Here is what an early check looks for, and why most children only need watching, not braces.",
+    category: "Orthodontics",
+    date: "2026-12-17",
+    readTime: "6 min read",
+    image: "/images/blog/milk-teeth.jpg",
+    imageAlt: "Smiling child showing a full set of teeth",
+    intro: [
+      "\"Let the milk teeth fall first, then we'll see.\" \"Braces can wait until after SSC.\" We hear these lines from parents in our Malibagh chamber almost every week. It makes sense — braces sound expensive, school is busy, and a child's crooked teeth often look like something they will grow out of.",
+      "Sometimes they do. But a few bite problems are much easier to guide while the jaw is still growing, usually between about 7 and 10 years of age. An early check does not mean early braces. Most of the time it simply means a dentist looks, takes note, and tells you when to come back. With the annual exams over and the winter holidays here, this is a good time to get it done.",
+    ],
+    sections: [
+      {
+        heading: "Why age 7?",
+        paragraphs: [
+          "The American Association of Orthodontists recommends that every child has a check with an orthodontist (a dentist who specialises in straightening teeth and correcting bites) no later than age 7. By then, the first permanent molars and front teeth have usually come in, so a dentist can see how the upper and lower jaws meet and whether there is enough room for the teeth still to come.",
+          "At this age the jaw bones are still growing. That growth can sometimes be guided with a simple appliance. Once growth slows in the teenage years, the same problem may need longer treatment, and occasionally tooth removal or even jaw surgery in adulthood. Early checking is about catching the small number of problems where timing really matters.",
+        ],
+      },
+      {
+        heading: "Signs worth a check, even before age 7",
+        list: [
+          "Upper front teeth sticking far forward (\"buck teeth\"), or lower front teeth sitting in front of the upper ones when the child bites",
+          "Some top teeth biting inside the bottom teeth on one side (a crossbite), or the jaw shifting sideways when the child closes",
+          "Front teeth that don't meet at all when the back teeth are together (an open bite)",
+          "Milk teeth lost very early because of decay or injury, or lost very late, with the adult tooth coming in behind",
+          "Severe crowding — new adult teeth coming in twisted or with no room at all",
+          "Thumb sucking still going on after about 5 years of age, or the child breathing through the mouth and snoring most nights",
+          "Difficulty biting or chewing, or a child who hides their smile because of teasing at school",
+        ],
+      },
+      {
+        heading: "The Bangladesh problem: \"milk teeth don't matter\"",
+        paragraphs: [
+          "One of the most common causes of crooked adult teeth we see is not genetics — it is untreated decay in milk teeth. Many families believe milk teeth will fall anyway, so a decayed back tooth is left until it hurts and then pulled out at the nearest pharmacy-side chamber. Sweet biscuits, chocolate, and sugary cha between meals make this decay very common in our children.",
+          "A milk tooth is a natural space holder for the adult tooth growing underneath it. If a back milk tooth is lost years early, the teeth beside it slowly drift into the gap, and the adult tooth later finds no room — it comes in twisted, high up, or stays stuck in the bone. A simple space maintainer (a small wire-and-band device that keeps the gap open) fitted at the right time is far cheaper and quicker than braces later. This is a big reason why early checks are especially worthwhile here.",
+        ],
+      },
+      {
+        heading: "What early treatment can — and can't — do",
+        paragraphs: [
+          "For most children the outcome of an early check is: \"Everything is developing normally, come back in a year.\" When something does need attention, early (phase 1) treatment is usually short and aimed at one specific problem. It does not replace full braces later in every case, and parents should be told that honestly.",
+          "There is good evidence for at least one benefit. A 2018 Cochrane review (an independent summary of the best available research) on children with prominent upper front teeth found that treatment started early, around age 7 to 11, reduced the chance of those front teeth being injured, compared with waiting until the teenage years. For children who play street cricket, football and run on hard school grounds, that matters. Early treatment may involve:",
+        ],
+        list: [
+          "A space maintainer after early loss of a milk tooth",
+          "A removable plate or a fixed expander to widen a narrow upper jaw and correct a crossbite",
+          "An appliance to help a child break a long-standing thumb-sucking habit",
+          "Removing a milk tooth that is blocking the adult tooth from coming in",
+          "Simply monitoring — the most common and cheapest \"treatment\" of all",
+        ],
+      },
+      {
+        heading: "How to prepare for the first check",
+        list: [
+          "Bring any old dental X-rays or treatment papers, and tell the dentist about thumb sucking, snoring or mouth breathing",
+          "Expect a short, painless visit: a look at the teeth and bite, and sometimes an X-ray to see the adult teeth still under the gums",
+          "Ask clear questions: Is anything needed now? What happens if we wait? When should we come back?",
+          "Keep treating decay in milk teeth — fillings and good brushing with fluoride toothpaste protect the space for adult teeth",
+          "Plan follow-ups around school calendars; many families find the winter holidays and Eid breaks easiest",
+        ],
+      },
+    ],
+    takeaway:
+      "You don't need to rush into braces, but you shouldn't wait for SSC either — get your child's teeth and bite checked around age 7 at Maxface Dental Care in Malibagh, and book the visit this winter holiday so any problem is caught while it is still small.",
+  },
 ];
 
 /** Display tags per post, shown on the article page next to the share row. */
 const postTags: Record<string, string[]> = {
+  "child-braces-check-age-7-early-orthodontic-bangladesh": ["Braces", "Kids' Orthodontics", "Milk Teeth"],
   "mouthwash-chlorhexidine-daily-use-guide-bangladesh": ["Mouthwash", "Chlorhexidine", "Oral Hygiene"],
   "gum-boil-pimple-on-gum-dead-tooth-abscess-bangladesh": ["Gum Boil", "Tooth Abscess", "Root Canal"],
   "asthma-inhaler-mouth-care-thrush-teeth-bangladesh": ["Asthma", "Oral Thrush", "Dry Mouth"],

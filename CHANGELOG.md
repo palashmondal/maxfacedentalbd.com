@@ -4,6 +4,22 @@ All notable changes on the `nextjs-rebuild` branch. One entry per commit.
 
 ## [Unreleased]
 
+### Add early orthodontic check (age 7) blog post, English + Bangla
+- New bilingual post: "Does Your Child Need Braces? Why the First Orthodontic
+  Check Should Happen Around Age 7" (Orthodontics) — why age 7, bite and
+  crowding warning signs, how early loss of decayed milk teeth causes crooked
+  adult teeth, what early (phase 1) treatment can and can't do, space
+  maintainers and expanders, and how to prepare for the first visit
+- Covers Bangladesh-specific context: waiting until after SSC, the "milk teeth
+  will fall anyway" belief, pharmacy-side extractions, sweet biscuits and
+  sugary cha between meals, street cricket injuries to protruding front teeth,
+  and planning visits around winter and Eid holidays; cites the American
+  Association of Orthodontists age-7 recommendation and the 2018 Cochrane
+  review on early treatment of prominent upper front teeth
+- Added to `lib/blog.ts` (English) and `lib/blog-bn.ts` (Bangla), linked via
+  `BN_BY_SLUG` in `lib/i18n/posts.ts`; both `/en/blog/` and `/bn/blog/`
+  routes build and sitemap.xml picks it up automatically
+
 ### Add mouthwash and chlorhexidine guide blog post, English + Bangla
 - New bilingual post: "Mouthwash: Do You Really Need It? Which Type, When to
   Use It, and the Chlorhexidine Mistake" (Preventive Care) — what mouthwash can
